@@ -1,0 +1,1541 @@
+[
+    {
+        "label": "math",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "math",
+        "description": "math",
+        "detail": "math",
+        "documentation": {}
+    },
+    {
+        "label": "p",
+        "kind": 5,
+        "importPath": "grade_calc",
+        "description": "grade_calc",
+        "peekOfCode": "p = 49+40+30+18+10+50+50+50\nce = 5+7.5+6+4+2.5+5+5+5+5+5\nex = 150 +200 + 250\npa = 11\nprint(p, \"/300\")\nprint(ce, \"/50\")\nprint(ex, \"/600\")\nprint(pa, \"/50\")\nprint(p+ce+ex+pa)",
+        "detail": "grade_calc",
+        "documentation": {}
+    },
+    {
+        "label": "ce",
+        "kind": 5,
+        "importPath": "grade_calc",
+        "description": "grade_calc",
+        "peekOfCode": "ce = 5+7.5+6+4+2.5+5+5+5+5+5\nex = 150 +200 + 250\npa = 11\nprint(p, \"/300\")\nprint(ce, \"/50\")\nprint(ex, \"/600\")\nprint(pa, \"/50\")\nprint(p+ce+ex+pa)",
+        "detail": "grade_calc",
+        "documentation": {}
+    },
+    {
+        "label": "ex",
+        "kind": 5,
+        "importPath": "grade_calc",
+        "description": "grade_calc",
+        "peekOfCode": "ex = 150 +200 + 250\npa = 11\nprint(p, \"/300\")\nprint(ce, \"/50\")\nprint(ex, \"/600\")\nprint(pa, \"/50\")\nprint(p+ce+ex+pa)",
+        "detail": "grade_calc",
+        "documentation": {}
+    },
+    {
+        "label": "pa",
+        "kind": 5,
+        "importPath": "grade_calc",
+        "description": "grade_calc",
+        "peekOfCode": "pa = 11\nprint(p, \"/300\")\nprint(ce, \"/50\")\nprint(ex, \"/600\")\nprint(pa, \"/50\")\nprint(p+ce+ex+pa)",
+        "detail": "grade_calc",
+        "documentation": {}
+    },
+    {
+        "label": "clean_text",
+        "kind": 2,
+        "importPath": "learn_0",
+        "description": "learn_0",
+        "peekOfCode": "def clean_text(s):\n    user_clean = \"\"\n    for u in s:\n        if u.isalpha():\n            user_clean += u\n        else: continue\n    return user_clean\ndef is_palindrome(c):\n    user_reversed = \"\"\n    for i in c:",
+        "detail": "learn_0",
+        "documentation": {}
+    },
+    {
+        "label": "is_palindrome",
+        "kind": 2,
+        "importPath": "learn_0",
+        "description": "learn_0",
+        "peekOfCode": "def is_palindrome(c):\n    user_reversed = \"\"\n    for i in c:\n        user_reversed = i + user_reversed\n    if user_reversed == c:\n        return True\n    else:\n        return False\nprint(wm)\nprint(mu)",
+        "detail": "learn_0",
+        "documentation": {}
+    },
+    {
+        "label": "wm",
+        "kind": 5,
+        "importPath": "learn_0",
+        "description": "learn_0",
+        "peekOfCode": "wm = \"Welcome to the Palindrome Checker! 🎉\\nEnter words or phrases, and I'll check if they are palindromes.\\nType 'exit' to stop.\"\nmu = \"1. Check a palindrome\\n2. View longest streak\\n3. Exit\"\npdl = []\npdc = 0\nst = 0\nls = 0\ndef clean_text(s):\n    user_clean = \"\"\n    for u in s:\n        if u.isalpha():",
+        "detail": "learn_0",
+        "documentation": {}
+    },
+    {
+        "label": "mu",
+        "kind": 5,
+        "importPath": "learn_0",
+        "description": "learn_0",
+        "peekOfCode": "mu = \"1. Check a palindrome\\n2. View longest streak\\n3. Exit\"\npdl = []\npdc = 0\nst = 0\nls = 0\ndef clean_text(s):\n    user_clean = \"\"\n    for u in s:\n        if u.isalpha():\n            user_clean += u",
+        "detail": "learn_0",
+        "documentation": {}
+    },
+    {
+        "label": "pdl",
+        "kind": 5,
+        "importPath": "learn_0",
+        "description": "learn_0",
+        "peekOfCode": "pdl = []\npdc = 0\nst = 0\nls = 0\ndef clean_text(s):\n    user_clean = \"\"\n    for u in s:\n        if u.isalpha():\n            user_clean += u\n        else: continue",
+        "detail": "learn_0",
+        "documentation": {}
+    },
+    {
+        "label": "pdc",
+        "kind": 5,
+        "importPath": "learn_0",
+        "description": "learn_0",
+        "peekOfCode": "pdc = 0\nst = 0\nls = 0\ndef clean_text(s):\n    user_clean = \"\"\n    for u in s:\n        if u.isalpha():\n            user_clean += u\n        else: continue\n    return user_clean",
+        "detail": "learn_0",
+        "documentation": {}
+    },
+    {
+        "label": "st",
+        "kind": 5,
+        "importPath": "learn_0",
+        "description": "learn_0",
+        "peekOfCode": "st = 0\nls = 0\ndef clean_text(s):\n    user_clean = \"\"\n    for u in s:\n        if u.isalpha():\n            user_clean += u\n        else: continue\n    return user_clean\ndef is_palindrome(c):",
+        "detail": "learn_0",
+        "documentation": {}
+    },
+    {
+        "label": "ls",
+        "kind": 5,
+        "importPath": "learn_0",
+        "description": "learn_0",
+        "peekOfCode": "ls = 0\ndef clean_text(s):\n    user_clean = \"\"\n    for u in s:\n        if u.isalpha():\n            user_clean += u\n        else: continue\n    return user_clean\ndef is_palindrome(c):\n    user_reversed = \"\"",
+        "detail": "learn_0",
+        "documentation": {}
+    },
+    {
+        "label": "user",
+        "kind": 5,
+        "importPath": "learn_1",
+        "description": "learn_1",
+        "peekOfCode": "user = input(\"Enter a sentance: \")\nuser_clean = \"\"\nfor i in user:\n    if i.isalpha():\n        user_clean += i\nact = input(\"Extract (v)owels, (c)onsonants, or (b)oth: \")\nact = act.lower()\nuser_extracted = \"\"\nvowels = \"AEIOUaeiou\"\nif act == \"v\":",
+        "detail": "learn_1",
+        "documentation": {}
+    },
+    {
+        "label": "user_clean",
+        "kind": 5,
+        "importPath": "learn_1",
+        "description": "learn_1",
+        "peekOfCode": "user_clean = \"\"\nfor i in user:\n    if i.isalpha():\n        user_clean += i\nact = input(\"Extract (v)owels, (c)onsonants, or (b)oth: \")\nact = act.lower()\nuser_extracted = \"\"\nvowels = \"AEIOUaeiou\"\nif act == \"v\":\n    for i in user_clean:",
+        "detail": "learn_1",
+        "documentation": {}
+    },
+    {
+        "label": "act",
+        "kind": 5,
+        "importPath": "learn_1",
+        "description": "learn_1",
+        "peekOfCode": "act = input(\"Extract (v)owels, (c)onsonants, or (b)oth: \")\nact = act.lower()\nuser_extracted = \"\"\nvowels = \"AEIOUaeiou\"\nif act == \"v\":\n    for i in user_clean:\n        if i in vowels:\n            user_extracted += i\n    if user_extracted == \"\":\n        print(\"No vowels found! Try again.\")",
+        "detail": "learn_1",
+        "documentation": {}
+    },
+    {
+        "label": "act",
+        "kind": 5,
+        "importPath": "learn_1",
+        "description": "learn_1",
+        "peekOfCode": "act = act.lower()\nuser_extracted = \"\"\nvowels = \"AEIOUaeiou\"\nif act == \"v\":\n    for i in user_clean:\n        if i in vowels:\n            user_extracted += i\n    if user_extracted == \"\":\n        print(\"No vowels found! Try again.\")\n        exit()",
+        "detail": "learn_1",
+        "documentation": {}
+    },
+    {
+        "label": "user_extracted",
+        "kind": 5,
+        "importPath": "learn_1",
+        "description": "learn_1",
+        "peekOfCode": "user_extracted = \"\"\nvowels = \"AEIOUaeiou\"\nif act == \"v\":\n    for i in user_clean:\n        if i in vowels:\n            user_extracted += i\n    if user_extracted == \"\":\n        print(\"No vowels found! Try again.\")\n        exit()\nif act == \"c\":",
+        "detail": "learn_1",
+        "documentation": {}
+    },
+    {
+        "label": "vowels",
+        "kind": 5,
+        "importPath": "learn_1",
+        "description": "learn_1",
+        "peekOfCode": "vowels = \"AEIOUaeiou\"\nif act == \"v\":\n    for i in user_clean:\n        if i in vowels:\n            user_extracted += i\n    if user_extracted == \"\":\n        print(\"No vowels found! Try again.\")\n        exit()\nif act == \"c\":\n    for i in user_clean:",
+        "detail": "learn_1",
+        "documentation": {}
+    },
+    {
+        "label": "fw_bw",
+        "kind": 5,
+        "importPath": "learn_1",
+        "description": "learn_1",
+        "peekOfCode": "fw_bw = input(\"Choose extraction direction (f)orward or (b)ackward: \").lower()\nstep = abs(int(input(\"Enter step value: \")))\nif fw_bw == \"b\":\n    step = -step\nstart_i = input(\"Enter starting indices (seperate with spaces): \")\nstart_list = start_i.split()\nstart_is = []\nfor num in start_list:\n    start_is.append(int(num))\nfor index in start_is:",
+        "detail": "learn_1",
+        "documentation": {}
+    },
+    {
+        "label": "step",
+        "kind": 5,
+        "importPath": "learn_1",
+        "description": "learn_1",
+        "peekOfCode": "step = abs(int(input(\"Enter step value: \")))\nif fw_bw == \"b\":\n    step = -step\nstart_i = input(\"Enter starting indices (seperate with spaces): \")\nstart_list = start_i.split()\nstart_is = []\nfor num in start_list:\n    start_is.append(int(num))\nfor index in start_is:\n    if index > len(user_extracted) - 1:",
+        "detail": "learn_1",
+        "documentation": {}
+    },
+    {
+        "label": "start_i",
+        "kind": 5,
+        "importPath": "learn_1",
+        "description": "learn_1",
+        "peekOfCode": "start_i = input(\"Enter starting indices (seperate with spaces): \")\nstart_list = start_i.split()\nstart_is = []\nfor num in start_list:\n    start_is.append(int(num))\nfor index in start_is:\n    if index > len(user_extracted) - 1:\n        print(f\"Invalid start index {index}. Try again.\")\n        exit()\nfor index in start_is:",
+        "detail": "learn_1",
+        "documentation": {}
+    },
+    {
+        "label": "start_list",
+        "kind": 5,
+        "importPath": "learn_1",
+        "description": "learn_1",
+        "peekOfCode": "start_list = start_i.split()\nstart_is = []\nfor num in start_list:\n    start_is.append(int(num))\nfor index in start_is:\n    if index > len(user_extracted) - 1:\n        print(f\"Invalid start index {index}. Try again.\")\n        exit()\nfor index in start_is:\n    print(f\"Hidden Message: {user_extracted[index::step]}\")",
+        "detail": "learn_1",
+        "documentation": {}
+    },
+    {
+        "label": "start_is",
+        "kind": 5,
+        "importPath": "learn_1",
+        "description": "learn_1",
+        "peekOfCode": "start_is = []\nfor num in start_list:\n    start_is.append(int(num))\nfor index in start_is:\n    if index > len(user_extracted) - 1:\n        print(f\"Invalid start index {index}. Try again.\")\n        exit()\nfor index in start_is:\n    print(f\"Hidden Message: {user_extracted[index::step]}\")",
+        "detail": "learn_1",
+        "documentation": {}
+    },
+    {
+        "label": "act",
+        "kind": 5,
+        "importPath": "learn_10",
+        "description": "learn_10",
+        "peekOfCode": "act = input(\":~ Enter filename ~: \")\ntry:\n    with open(act, \"r\") as file:\n        content = file.read().lower()\nexcept:\n    print(\"File not found.\")\n    exit()\nword = input(\":~ Enter the word to count ~:\").lower()\ncount = content.count(word)\nprint(\"The word\", word, \"appears\", count, \"times.\")",
+        "detail": "learn_10",
+        "documentation": {}
+    },
+    {
+        "label": "word",
+        "kind": 5,
+        "importPath": "learn_10",
+        "description": "learn_10",
+        "peekOfCode": "word = input(\":~ Enter the word to count ~:\").lower()\ncount = content.count(word)\nprint(\"The word\", word, \"appears\", count, \"times.\")",
+        "detail": "learn_10",
+        "documentation": {}
+    },
+    {
+        "label": "count",
+        "kind": 5,
+        "importPath": "learn_10",
+        "description": "learn_10",
+        "peekOfCode": "count = content.count(word)\nprint(\"The word\", word, \"appears\", count, \"times.\")",
+        "detail": "learn_10",
+        "documentation": {}
+    },
+    {
+        "label": "act",
+        "kind": 5,
+        "importPath": "learn_11",
+        "description": "learn_11",
+        "peekOfCode": "act = input(\":~ Enter filename ~: \")\ntry:\n    with open(act, \"r\") as file:\n        content = file.read()\nexcept:\n    print(\"File not found.\")\n    exit()\nwordfind = input(\":~ Enter the word to find ~: \")\nwordReplace = input(\":~ Enter the replacement word ~: \")\nreplaced = content.replace(wordfind, wordReplace)",
+        "detail": "learn_11",
+        "documentation": {}
+    },
+    {
+        "label": "wordfind",
+        "kind": 5,
+        "importPath": "learn_11",
+        "description": "learn_11",
+        "peekOfCode": "wordfind = input(\":~ Enter the word to find ~: \")\nwordReplace = input(\":~ Enter the replacement word ~: \")\nreplaced = content.replace(wordfind, wordReplace)\nwith open(act, \"w\") as file:\n    file.write(replaced)\nfile.close()",
+        "detail": "learn_11",
+        "documentation": {}
+    },
+    {
+        "label": "wordReplace",
+        "kind": 5,
+        "importPath": "learn_11",
+        "description": "learn_11",
+        "peekOfCode": "wordReplace = input(\":~ Enter the replacement word ~: \")\nreplaced = content.replace(wordfind, wordReplace)\nwith open(act, \"w\") as file:\n    file.write(replaced)\nfile.close()",
+        "detail": "learn_11",
+        "documentation": {}
+    },
+    {
+        "label": "replaced",
+        "kind": 5,
+        "importPath": "learn_11",
+        "description": "learn_11",
+        "peekOfCode": "replaced = content.replace(wordfind, wordReplace)\nwith open(act, \"w\") as file:\n    file.write(replaced)\nfile.close()",
+        "detail": "learn_11",
+        "documentation": {}
+    },
+    {
+        "label": "act",
+        "kind": 5,
+        "importPath": "learn_12",
+        "description": "learn_12",
+        "peekOfCode": "act = input(\":~ Enter filename ~: \")\ntry:\n    with open(act, \"r\") as file:\n        content = file.read()\nexcept:\n    print(\"File not found.\")\n    exit()\nlines = content.count(\"\\n\") + 1\nwords = 0\nin_word = False",
+        "detail": "learn_12",
+        "documentation": {}
+    },
+    {
+        "label": "lines",
+        "kind": 5,
+        "importPath": "learn_12",
+        "description": "learn_12",
+        "peekOfCode": "lines = content.count(\"\\n\") + 1\nwords = 0\nin_word = False\nfor ch in content:\n    if ch.isalpha():\n        if not in_word:\n            word += 1\n            in_word = True\n    else:\n        in_word= False",
+        "detail": "learn_12",
+        "documentation": {}
+    },
+    {
+        "label": "words",
+        "kind": 5,
+        "importPath": "learn_12",
+        "description": "learn_12",
+        "peekOfCode": "words = 0\nin_word = False\nfor ch in content:\n    if ch.isalpha():\n        if not in_word:\n            word += 1\n            in_word = True\n    else:\n        in_word= False\ncharacters = content.count()",
+        "detail": "learn_12",
+        "documentation": {}
+    },
+    {
+        "label": "in_word",
+        "kind": 5,
+        "importPath": "learn_12",
+        "description": "learn_12",
+        "peekOfCode": "in_word = False\nfor ch in content:\n    if ch.isalpha():\n        if not in_word:\n            word += 1\n            in_word = True\n    else:\n        in_word= False\ncharacters = content.count()\nprint(\"Lines:\", lines, \"\\nWords:\", words, \"\\nCharacters:\", characters)",
+        "detail": "learn_12",
+        "documentation": {}
+    },
+    {
+        "label": "characters",
+        "kind": 5,
+        "importPath": "learn_12",
+        "description": "learn_12",
+        "peekOfCode": "characters = content.count()\nprint(\"Lines:\", lines, \"\\nWords:\", words, \"\\nCharacters:\", characters)",
+        "detail": "learn_12",
+        "documentation": {}
+    },
+    {
+        "label": "act",
+        "kind": 5,
+        "importPath": "learn_13",
+        "description": "learn_13",
+        "peekOfCode": "act = input(\":~ Enter filename ~: \")\ntry:\n    with open(act, \"r\") as file:\n        wordcount = 0\n        word = input(\":~ Enter the word to count ~:\").lower()\n        for line in file:\n            wordcount += line.lower().count(word)\n        print(\"The word\", word, \"appears\", wordcount,\"times.\")\nexcept:\n    print(\"File not found.\")",
+        "detail": "learn_13",
+        "documentation": {}
+    },
+    {
+        "label": "sentence",
+        "kind": 5,
+        "importPath": "learn_14",
+        "description": "learn_14",
+        "peekOfCode": "sentence = input(\":~ Enter a sentence ~: \").lower()\n# Step 2: Create a word frequency dictionary\nwords = sentence.split()\nword_count = {}\nfor word in words:\n    word_count[word] = word_count.get(word, 0) + 1  # Counting words\n# Step 3: Reverse the dictionary (swap keys & values)\nreversed_dict = {}\nfor word, count in word_count.items():\n    if count not in reversed_dict:",
+        "detail": "learn_14",
+        "documentation": {}
+    },
+    {
+        "label": "words",
+        "kind": 5,
+        "importPath": "learn_14",
+        "description": "learn_14",
+        "peekOfCode": "words = sentence.split()\nword_count = {}\nfor word in words:\n    word_count[word] = word_count.get(word, 0) + 1  # Counting words\n# Step 3: Reverse the dictionary (swap keys & values)\nreversed_dict = {}\nfor word, count in word_count.items():\n    if count not in reversed_dict:\n        reversed_dict[count] = word  # Store first word with this count\n    else:",
+        "detail": "learn_14",
+        "documentation": {}
+    },
+    {
+        "label": "word_count",
+        "kind": 5,
+        "importPath": "learn_14",
+        "description": "learn_14",
+        "peekOfCode": "word_count = {}\nfor word in words:\n    word_count[word] = word_count.get(word, 0) + 1  # Counting words\n# Step 3: Reverse the dictionary (swap keys & values)\nreversed_dict = {}\nfor word, count in word_count.items():\n    if count not in reversed_dict:\n        reversed_dict[count] = word  # Store first word with this count\n    else:\n        reversed_dict[count] += \", \" + word  # Append words with the same count",
+        "detail": "learn_14",
+        "documentation": {}
+    },
+    {
+        "label": "reversed_dict",
+        "kind": 5,
+        "importPath": "learn_14",
+        "description": "learn_14",
+        "peekOfCode": "reversed_dict = {}\nfor word, count in word_count.items():\n    if count not in reversed_dict:\n        reversed_dict[count] = word  # Store first word with this count\n    else:\n        reversed_dict[count] += \", \" + word  # Append words with the same count\n# Step 4: Print the reversed dictionary\nprint(\"\\nReversed dictionary:\")\nfor count, words in reversed_dict.items():\n    print(f\"{count}: {words}\")",
+        "detail": "learn_14",
+        "documentation": {}
+    },
+    {
+        "label": "act",
+        "kind": 5,
+        "importPath": "learn_15",
+        "description": "learn_15",
+        "peekOfCode": "act = input(\"Enter Word: \").lower()\nsynonyms = {\n    \"happy\": \"joyful, cheerful, content\",\n    \"sad\": \"unhappy, sorrowful, gloomy\",\n    \"fast\": \"quick, speedy, rapid\",\n    \"slow\": \"leisurely, sluggish, unhurried\",\n    \"strong\": \"powerful, sturdy, resilient\",\n    \"weak\": \"frail, fragile, feeble\",\n    \"smart\": \"intelligent, clever, bright\",\n    \"dumb\": \"unintelligent, clueless, dim-witted\",",
+        "detail": "learn_15",
+        "documentation": {}
+    },
+    {
+        "label": "synonyms",
+        "kind": 5,
+        "importPath": "learn_15",
+        "description": "learn_15",
+        "peekOfCode": "synonyms = {\n    \"happy\": \"joyful, cheerful, content\",\n    \"sad\": \"unhappy, sorrowful, gloomy\",\n    \"fast\": \"quick, speedy, rapid\",\n    \"slow\": \"leisurely, sluggish, unhurried\",\n    \"strong\": \"powerful, sturdy, resilient\",\n    \"weak\": \"frail, fragile, feeble\",\n    \"smart\": \"intelligent, clever, bright\",\n    \"dumb\": \"unintelligent, clueless, dim-witted\",\n    \"big\": \"large, huge, massive\",",
+        "detail": "learn_15",
+        "documentation": {}
+    },
+    {
+        "label": "positions",
+        "kind": 5,
+        "importPath": "learn_16",
+        "description": "learn_16",
+        "peekOfCode": "positions = {\n    1: \"apple\",\n    2: \"grape\",\n    3: \"cherry\"\n}\nstr_mod = \":~ Enter a position to modify ~:\"\nstr_val = \":~ Enter a new value ~:\"\nmod = int(input(str_mod))\nval = input(str_val)\npositions[mod] = val",
+        "detail": "learn_16",
+        "documentation": {}
+    },
+    {
+        "label": "str_mod",
+        "kind": 5,
+        "importPath": "learn_16",
+        "description": "learn_16",
+        "peekOfCode": "str_mod = \":~ Enter a position to modify ~:\"\nstr_val = \":~ Enter a new value ~:\"\nmod = int(input(str_mod))\nval = input(str_val)\npositions[mod] = val\nprint(\"Unexpected Error\")\nprint(\"Updated Dictionary:\")",
+        "detail": "learn_16",
+        "documentation": {}
+    },
+    {
+        "label": "str_val",
+        "kind": 5,
+        "importPath": "learn_16",
+        "description": "learn_16",
+        "peekOfCode": "str_val = \":~ Enter a new value ~:\"\nmod = int(input(str_mod))\nval = input(str_val)\npositions[mod] = val\nprint(\"Unexpected Error\")\nprint(\"Updated Dictionary:\")",
+        "detail": "learn_16",
+        "documentation": {}
+    },
+    {
+        "label": "mod",
+        "kind": 5,
+        "importPath": "learn_16",
+        "description": "learn_16",
+        "peekOfCode": "mod = int(input(str_mod))\nval = input(str_val)\npositions[mod] = val\nprint(\"Unexpected Error\")\nprint(\"Updated Dictionary:\")",
+        "detail": "learn_16",
+        "documentation": {}
+    },
+    {
+        "label": "val",
+        "kind": 5,
+        "importPath": "learn_16",
+        "description": "learn_16",
+        "peekOfCode": "val = input(str_val)\npositions[mod] = val\nprint(\"Unexpected Error\")\nprint(\"Updated Dictionary:\")",
+        "detail": "learn_16",
+        "documentation": {}
+    },
+    {
+        "label": "positions[mod]",
+        "kind": 5,
+        "importPath": "learn_16",
+        "description": "learn_16",
+        "peekOfCode": "positions[mod] = val\nprint(\"Unexpected Error\")\nprint(\"Updated Dictionary:\")",
+        "detail": "learn_16",
+        "documentation": {}
+    },
+    {
+        "label": "positions",
+        "kind": 5,
+        "importPath": "learn_17",
+        "description": "learn_17",
+        "peekOfCode": "positions = {\n    1: \"apple\",\n    2: \"grape\",\n    3: \"cherry\"\n}\nswap_positions = {}\nfor item, position in positions.items():\n    swap_positions[item, position]\nprint(swap_positions)",
+        "detail": "learn_17",
+        "documentation": {}
+    },
+    {
+        "label": "swap_positions",
+        "kind": 5,
+        "importPath": "learn_17",
+        "description": "learn_17",
+        "peekOfCode": "swap_positions = {}\nfor item, position in positions.items():\n    swap_positions[item, position]\nprint(swap_positions)",
+        "detail": "learn_17",
+        "documentation": {}
+    },
+    {
+        "label": "positions",
+        "kind": 5,
+        "importPath": "learn_18",
+        "description": "learn_18",
+        "peekOfCode": "positions = {\n    1: \"apple\",\n    2: \"banana\",\n    3: \"apple\",\n    4: \"banana\"\n}\nswap_positions = {}\nfor num, item in positions.items():\n    if item in swap_positions:\n        swap_positions[item] += f\", {num}\"",
+        "detail": "learn_18",
+        "documentation": {}
+    },
+    {
+        "label": "swap_positions",
+        "kind": 5,
+        "importPath": "learn_18",
+        "description": "learn_18",
+        "peekOfCode": "swap_positions = {}\nfor num, item in positions.items():\n    if item in swap_positions:\n        swap_positions[item] += f\", {num}\"\n    else:\n        swap_positions[item] = f\"{num}\"\nprint(swap_positions)",
+        "detail": "learn_18",
+        "documentation": {}
+    },
+    {
+        "label": "dict",
+        "kind": 5,
+        "importPath": "learn_19",
+        "description": "learn_19",
+        "peekOfCode": "dict = {}\nwhile True:\n    name = input(\":~ Enter a name ~: \")\n    number = input(\":~ Enter a number ~: \")\n    if name not in dict:\n        dict[name] = number\n    act = input(\":~ Do you want to add more data? (yes/no) ~: \").lower()\n    if act != \"yes\":\n        break\ndict = list(dict.items())",
+        "detail": "learn_19",
+        "documentation": {}
+    },
+    {
+        "label": "dict",
+        "kind": 5,
+        "importPath": "learn_19",
+        "description": "learn_19",
+        "peekOfCode": "dict = list(dict.items())\nprint(\"\\nFinal List of Tuples:\", dict)",
+        "detail": "learn_19",
+        "documentation": {}
+    },
+    {
+        "label": "user",
+        "kind": 5,
+        "importPath": "learn_2",
+        "description": "learn_2",
+        "peekOfCode": "user = input(\":~ Enter a string ~:\")\nunderuser = user.replace(\" \",\"_\")\nvowels = \"AEIOUaeiou\"\nnum_cons = 0\nnum_vowels = 0\nmoduser = \"\"\nfor ch in underuser:\n    if ch in vowels:\n        num_vowels += 1\n    elif ch.isalpha():",
+        "detail": "learn_2",
+        "documentation": {}
+    },
+    {
+        "label": "underuser",
+        "kind": 5,
+        "importPath": "learn_2",
+        "description": "learn_2",
+        "peekOfCode": "underuser = user.replace(\" \",\"_\")\nvowels = \"AEIOUaeiou\"\nnum_cons = 0\nnum_vowels = 0\nmoduser = \"\"\nfor ch in underuser:\n    if ch in vowels:\n        num_vowels += 1\n    elif ch.isalpha():\n        moduser += ch",
+        "detail": "learn_2",
+        "documentation": {}
+    },
+    {
+        "label": "vowels",
+        "kind": 5,
+        "importPath": "learn_2",
+        "description": "learn_2",
+        "peekOfCode": "vowels = \"AEIOUaeiou\"\nnum_cons = 0\nnum_vowels = 0\nmoduser = \"\"\nfor ch in underuser:\n    if ch in vowels:\n        num_vowels += 1\n    elif ch.isalpha():\n        moduser += ch\n        num_cons += 1",
+        "detail": "learn_2",
+        "documentation": {}
+    },
+    {
+        "label": "num_cons",
+        "kind": 5,
+        "importPath": "learn_2",
+        "description": "learn_2",
+        "peekOfCode": "num_cons = 0\nnum_vowels = 0\nmoduser = \"\"\nfor ch in underuser:\n    if ch in vowels:\n        num_vowels += 1\n    elif ch.isalpha():\n        moduser += ch\n        num_cons += 1\nprint(f\"Original: {user}\\nModified: {moduser}\\nNumber of vowels: {num_vowels}\\nNumber of consonants: {num_cons}\")",
+        "detail": "learn_2",
+        "documentation": {}
+    },
+    {
+        "label": "num_vowels",
+        "kind": 5,
+        "importPath": "learn_2",
+        "description": "learn_2",
+        "peekOfCode": "num_vowels = 0\nmoduser = \"\"\nfor ch in underuser:\n    if ch in vowels:\n        num_vowels += 1\n    elif ch.isalpha():\n        moduser += ch\n        num_cons += 1\nprint(f\"Original: {user}\\nModified: {moduser}\\nNumber of vowels: {num_vowels}\\nNumber of consonants: {num_cons}\")",
+        "detail": "learn_2",
+        "documentation": {}
+    },
+    {
+        "label": "moduser",
+        "kind": 5,
+        "importPath": "learn_2",
+        "description": "learn_2",
+        "peekOfCode": "moduser = \"\"\nfor ch in underuser:\n    if ch in vowels:\n        num_vowels += 1\n    elif ch.isalpha():\n        moduser += ch\n        num_cons += 1\nprint(f\"Original: {user}\\nModified: {moduser}\\nNumber of vowels: {num_vowels}\\nNumber of consonants: {num_cons}\")",
+        "detail": "learn_2",
+        "documentation": {}
+    },
+    {
+        "label": "dic",
+        "kind": 5,
+        "importPath": "learn_20",
+        "description": "learn_20",
+        "peekOfCode": "dic = {}\ntry:\n    with open(\"sample.txt\", \"r\") as file:\n        content = file.read().split()\n        for word in content:\n            word = word.strip(\".,!?()[]{}'\\\"\")\n            dic[word] = dic.get(word, 0) + 1\nexcept:\n    print(\"Invalid File\")\nprint(dic)",
+        "detail": "learn_20",
+        "documentation": {}
+    },
+    {
+        "label": "students",
+        "kind": 5,
+        "importPath": "learn_21",
+        "description": "learn_21",
+        "peekOfCode": "students = {\n    \"Alice\": {\"Math\": 85, \"English\": 90, \"Science\": 88},\n    \"Bob\": {\"Math\": 78, \"English\": 83, \"Science\": 80}\n}\ninp_act = \":~ Choose an action (1) Add Student (2) Update Grade (3) View All (4) Average Grade (5) Exit ~:\"\ninp_name = \":~ Enter student name ~:\"\ninp_subject = \":~ Enter subject ~:\"\ninp_grade = \":~ Enter grade ~:\"\nact = int(input(inp_act))\ntry:",
+        "detail": "learn_21",
+        "documentation": {}
+    },
+    {
+        "label": "inp_act",
+        "kind": 5,
+        "importPath": "learn_21",
+        "description": "learn_21",
+        "peekOfCode": "inp_act = \":~ Choose an action (1) Add Student (2) Update Grade (3) View All (4) Average Grade (5) Exit ~:\"\ninp_name = \":~ Enter student name ~:\"\ninp_subject = \":~ Enter subject ~:\"\ninp_grade = \":~ Enter grade ~:\"\nact = int(input(inp_act))\ntry:\n    if act == 1:\n        name = input(inp_name)\n        students[name] = {\"Math\":[], \"English\":[], \"Science\":[]}\n        subject = input(inp_subject)",
+        "detail": "learn_21",
+        "documentation": {}
+    },
+    {
+        "label": "inp_name",
+        "kind": 5,
+        "importPath": "learn_21",
+        "description": "learn_21",
+        "peekOfCode": "inp_name = \":~ Enter student name ~:\"\ninp_subject = \":~ Enter subject ~:\"\ninp_grade = \":~ Enter grade ~:\"\nact = int(input(inp_act))\ntry:\n    if act == 1:\n        name = input(inp_name)\n        students[name] = {\"Math\":[], \"English\":[], \"Science\":[]}\n        subject = input(inp_subject)\n        if subject not in students[name]:",
+        "detail": "learn_21",
+        "documentation": {}
+    },
+    {
+        "label": "inp_subject",
+        "kind": 5,
+        "importPath": "learn_21",
+        "description": "learn_21",
+        "peekOfCode": "inp_subject = \":~ Enter subject ~:\"\ninp_grade = \":~ Enter grade ~:\"\nact = int(input(inp_act))\ntry:\n    if act == 1:\n        name = input(inp_name)\n        students[name] = {\"Math\":[], \"English\":[], \"Science\":[]}\n        subject = input(inp_subject)\n        if subject not in students[name]:\n                print(\"This subject dont real man\")",
+        "detail": "learn_21",
+        "documentation": {}
+    },
+    {
+        "label": "inp_grade",
+        "kind": 5,
+        "importPath": "learn_21",
+        "description": "learn_21",
+        "peekOfCode": "inp_grade = \":~ Enter grade ~:\"\nact = int(input(inp_act))\ntry:\n    if act == 1:\n        name = input(inp_name)\n        students[name] = {\"Math\":[], \"English\":[], \"Science\":[]}\n        subject = input(inp_subject)\n        if subject not in students[name]:\n                print(\"This subject dont real man\")\n        else:",
+        "detail": "learn_21",
+        "documentation": {}
+    },
+    {
+        "label": "act",
+        "kind": 5,
+        "importPath": "learn_21",
+        "description": "learn_21",
+        "peekOfCode": "act = int(input(inp_act))\ntry:\n    if act == 1:\n        name = input(inp_name)\n        students[name] = {\"Math\":[], \"English\":[], \"Science\":[]}\n        subject = input(inp_subject)\n        if subject not in students[name]:\n                print(\"This subject dont real man\")\n        else:\n            grade = int(input(inp_grade))",
+        "detail": "learn_21",
+        "documentation": {}
+    },
+    {
+        "label": "num",
+        "kind": 5,
+        "importPath": "learn_25",
+        "description": "learn_25",
+        "peekOfCode": "num = 0\ntry:\n    with open(\"numbers.txt\", \"r\") as file:\n        for line in file.readlines():\n            try:\n                num += float(line)\n            except:\n                continue\nexcept:\n    print(\"It brek\")",
+        "detail": "learn_25",
+        "documentation": {}
+    },
+    {
+        "label": "finder",
+        "kind": 5,
+        "importPath": "learn_26",
+        "description": "learn_26",
+        "peekOfCode": "finder = input(\"Word: \").lower().strip()\ntry:\n    with open(\"quotes.txt\", \"r\") as file:\n        content = file.read().lower().count(finder)\n    print(f\"The word '{finder}' appears {content} times\")\nexcept:\n    print(\"Brek\")",
+        "detail": "learn_26",
+        "documentation": {}
+    },
+    {
+        "label": "txt",
+        "kind": 5,
+        "importPath": "learn_27",
+        "description": "learn_27",
+        "peekOfCode": "txt = \"\"\ntry:\n    with open(\"quotes.txt\", \"r\") as file:\n        for ch in file.read().strip():\n            if ch.lower() in \"aeiou\":\n                txt += ch.lower()\n            else:\n                continue\n    with open(\"vowels.txt\", \"w\") as vow:\n        vow.write(txt)",
+        "detail": "learn_27",
+        "documentation": {}
+    },
+    {
+        "label": "clean",
+        "kind": 5,
+        "importPath": "learn_29",
+        "description": "learn_29",
+        "peekOfCode": "clean = []\ntry:\n    with open(\"quotes.txt\", \"r\") as file:\n        consent = file.read().split()\n    for word in consent:\n        cleaned = word.strip(\".,!?\\\"'\").lower()\n        if cleaned not in clean:\n            clean.append(cleaned)\n    clean.sort()\n    print(len(clean))",
+        "detail": "learn_29",
+        "documentation": {}
+    },
+    {
+        "label": "user",
+        "kind": 5,
+        "importPath": "learn_3",
+        "description": "learn_3",
+        "peekOfCode": "user = input(\":~ Enter a string ~:\").lower()\nalphach = \"\"\nfor ch in user:\n    if ch.isalpha():\n        alphach += ch\nunique_let = \"\"\nfrequency_uni = 0\nfrequent_let = \"\"\nfrequency = 1\nfor letter in alphach:",
+        "detail": "learn_3",
+        "documentation": {}
+    },
+    {
+        "label": "alphach",
+        "kind": 5,
+        "importPath": "learn_3",
+        "description": "learn_3",
+        "peekOfCode": "alphach = \"\"\nfor ch in user:\n    if ch.isalpha():\n        alphach += ch\nunique_let = \"\"\nfrequency_uni = 0\nfrequent_let = \"\"\nfrequency = 1\nfor letter in alphach:\n    if letter in unique_let:",
+        "detail": "learn_3",
+        "documentation": {}
+    },
+    {
+        "label": "unique_let",
+        "kind": 5,
+        "importPath": "learn_3",
+        "description": "learn_3",
+        "peekOfCode": "unique_let = \"\"\nfrequency_uni = 0\nfrequent_let = \"\"\nfrequency = 1\nfor letter in alphach:\n    if letter in unique_let:\n        continue\n    unique_let += letter\n    frequency_uni += 1\n    count = alphach.count(letter)",
+        "detail": "learn_3",
+        "documentation": {}
+    },
+    {
+        "label": "frequency_uni",
+        "kind": 5,
+        "importPath": "learn_3",
+        "description": "learn_3",
+        "peekOfCode": "frequency_uni = 0\nfrequent_let = \"\"\nfrequency = 1\nfor letter in alphach:\n    if letter in unique_let:\n        continue\n    unique_let += letter\n    frequency_uni += 1\n    count = alphach.count(letter)\n    if count > frequency:",
+        "detail": "learn_3",
+        "documentation": {}
+    },
+    {
+        "label": "frequent_let",
+        "kind": 5,
+        "importPath": "learn_3",
+        "description": "learn_3",
+        "peekOfCode": "frequent_let = \"\"\nfrequency = 1\nfor letter in alphach:\n    if letter in unique_let:\n        continue\n    unique_let += letter\n    frequency_uni += 1\n    count = alphach.count(letter)\n    if count > frequency:\n        frequent_let = letter",
+        "detail": "learn_3",
+        "documentation": {}
+    },
+    {
+        "label": "frequency",
+        "kind": 5,
+        "importPath": "learn_3",
+        "description": "learn_3",
+        "peekOfCode": "frequency = 1\nfor letter in alphach:\n    if letter in unique_let:\n        continue\n    unique_let += letter\n    frequency_uni += 1\n    count = alphach.count(letter)\n    if count > frequency:\n        frequent_let = letter\n        frequency = count",
+        "detail": "learn_3",
+        "documentation": {}
+    },
+    {
+        "label": "nums",
+        "kind": 5,
+        "importPath": "learn_30",
+        "description": "learn_30",
+        "peekOfCode": "nums = []\ninp = \"\"\nwhile inp != \"done\":\n    inp = input(\"Input a num for a list:\")\n    try:\n        num = float(inp)\n        nums.append(num)\n    except:\n        continue\nprint(len(nums))",
+        "detail": "learn_30",
+        "documentation": {}
+    },
+    {
+        "label": "inp",
+        "kind": 5,
+        "importPath": "learn_30",
+        "description": "learn_30",
+        "peekOfCode": "inp = \"\"\nwhile inp != \"done\":\n    inp = input(\"Input a num for a list:\")\n    try:\n        num = float(inp)\n        nums.append(num)\n    except:\n        continue\nprint(len(nums))\nprint(min(nums))",
+        "detail": "learn_30",
+        "documentation": {}
+    },
+    {
+        "label": "students",
+        "kind": 5,
+        "importPath": "learn_31",
+        "description": "learn_31",
+        "peekOfCode": "students = []\nwhile True:\n    name = input(\"Type your name: \")\n    score = input(\"Type your score: \")\n    if name == 'done':\n        break\n    try:\n        score = float(score)\n        student = (name, score)\n        students.append(student)",
+        "detail": "learn_31",
+        "documentation": {}
+    },
+    {
+        "label": "everybody",
+        "kind": 5,
+        "importPath": "learn_32",
+        "description": "learn_32",
+        "peekOfCode": "everybody = []\nsumof = 0\ntry: \n    with open(\"birthdays.txt\", \"r\") as file:\n        lines = file.readlines()\n        for line in lines:\n            line = line.split(\",\")\n            person = (line[0].strip(), (2025 - int(line[1].strip())))\n            everybody.append(person)\n        everybody.sort(key=lambda x: x[1])",
+        "detail": "learn_32",
+        "documentation": {}
+    },
+    {
+        "label": "sumof",
+        "kind": 5,
+        "importPath": "learn_32",
+        "description": "learn_32",
+        "peekOfCode": "sumof = 0\ntry: \n    with open(\"birthdays.txt\", \"r\") as file:\n        lines = file.readlines()\n        for line in lines:\n            line = line.split(\",\")\n            person = (line[0].strip(), (2025 - int(line[1].strip())))\n            everybody.append(person)\n        everybody.sort(key=lambda x: x[1])\n        print(everybody[-1])",
+        "detail": "learn_32",
+        "documentation": {}
+    },
+    {
+        "label": "add_one_in_place",
+        "kind": 2,
+        "importPath": "learn_33",
+        "description": "learn_33",
+        "peekOfCode": "def add_one_in_place(lst):\n    for i in range(len(lst)):\n        lst[i] += 1\ndef add_one_copy(lst):\n    new_list = lst.copy()\n    for i in range(len(new_list)):\n        new_list[i] += 1\n    return new_list",
+        "detail": "learn_33",
+        "documentation": {}
+    },
+    {
+        "label": "add_one_copy",
+        "kind": 2,
+        "importPath": "learn_33",
+        "description": "learn_33",
+        "peekOfCode": "def add_one_copy(lst):\n    new_list = lst.copy()\n    for i in range(len(new_list)):\n        new_list[i] += 1\n    return new_list",
+        "detail": "learn_33",
+        "documentation": {}
+    },
+    {
+        "label": "nums",
+        "kind": 5,
+        "importPath": "learn_33",
+        "description": "learn_33",
+        "peekOfCode": "nums = [2,4,6]\ndef add_one_in_place(lst):\n    for i in range(len(lst)):\n        lst[i] += 1\ndef add_one_copy(lst):\n    new_list = lst.copy()\n    for i in range(len(new_list)):\n        new_list[i] += 1\n    return new_list",
+        "detail": "learn_33",
+        "documentation": {}
+    },
+    {
+        "label": "clean_names",
+        "kind": 2,
+        "importPath": "learn_34",
+        "description": "learn_34",
+        "peekOfCode": "def clean_names(names_list):\n    clean = []\n    for name in names_list:\n        strip = name.strip()\n        if strip:\n            clean.append(strip.capitalize())\n    names_list[:] = clean\nclean_names(messy)\nprint(messy)",
+        "detail": "learn_34",
+        "documentation": {}
+    },
+    {
+        "label": "messy",
+        "kind": 5,
+        "importPath": "learn_34",
+        "description": "learn_34",
+        "peekOfCode": "messy = [\" alice \", \"BOB\", \"  \", \"charLie\", \"   daisy\"]\ndef clean_names(names_list):\n    clean = []\n    for name in names_list:\n        strip = name.strip()\n        if strip:\n            clean.append(strip.capitalize())\n    names_list[:] = clean\nclean_names(messy)\nprint(messy)",
+        "detail": "learn_34",
+        "documentation": {}
+    },
+    {
+        "label": "update_prices",
+        "kind": 2,
+        "importPath": "learn_35",
+        "description": "learn_35",
+        "peekOfCode": "def update_prices(lst):\n    l = 0\n    for i in range(len(lst)):\n        name = lst[i][0]\n        price = lst[i][1]\n        inc = round(price + (price*0.1),3)\n        lst[i] = (name, inc)\nupdate_prices(products)\nprint(products)",
+        "detail": "learn_35",
+        "documentation": {}
+    },
+    {
+        "label": "products",
+        "kind": 5,
+        "importPath": "learn_35",
+        "description": "learn_35",
+        "peekOfCode": "products = [(\"apple\", 1.0), (\"banana\", 0.5), (\"carrot\", 0.25)]\ndef update_prices(lst):\n    l = 0\n    for i in range(len(lst)):\n        name = lst[i][0]\n        price = lst[i][1]\n        inc = round(price + (price*0.1),3)\n        lst[i] = (name, inc)\nupdate_prices(products)\nprint(products)",
+        "detail": "learn_35",
+        "documentation": {}
+    },
+    {
+        "label": "find_most_expensive",
+        "kind": 2,
+        "importPath": "learn_36",
+        "description": "learn_36",
+        "peekOfCode": "def find_most_expensive(lst):\n    most_exp = max(lst, key=lambda x: x[1])\n    return most_exp[0]\nname = find_most_expensive(products)\nprint(name)",
+        "detail": "learn_36",
+        "documentation": {}
+    },
+    {
+        "label": "products",
+        "kind": 5,
+        "importPath": "learn_36",
+        "description": "learn_36",
+        "peekOfCode": "products = [('apple', 1.1), ('banana', 0.55), ('carrot', 0.275)]\ndef find_most_expensive(lst):\n    most_exp = max(lst, key=lambda x: x[1])\n    return most_exp[0]\nname = find_most_expensive(products)\nprint(name)",
+        "detail": "learn_36",
+        "documentation": {}
+    },
+    {
+        "label": "name",
+        "kind": 5,
+        "importPath": "learn_36",
+        "description": "learn_36",
+        "peekOfCode": "name = find_most_expensive(products)\nprint(name)",
+        "detail": "learn_36",
+        "documentation": {}
+    },
+    {
+        "label": "file",
+        "kind": 5,
+        "importPath": "learn_37",
+        "description": "learn_37",
+        "peekOfCode": "file = open(\"quotes.txt\", \"r\")\nsplt = file.read().strip().split()\nfile.close()\ndic = {}\nfor word in splt:\n    if word not in dic:\n        cnt = splt.count(word)\n        dic[word] = cnt",
+        "detail": "learn_37",
+        "documentation": {}
+    },
+    {
+        "label": "splt",
+        "kind": 5,
+        "importPath": "learn_37",
+        "description": "learn_37",
+        "peekOfCode": "splt = file.read().strip().split()\nfile.close()\ndic = {}\nfor word in splt:\n    if word not in dic:\n        cnt = splt.count(word)\n        dic[word] = cnt",
+        "detail": "learn_37",
+        "documentation": {}
+    },
+    {
+        "label": "dic",
+        "kind": 5,
+        "importPath": "learn_37",
+        "description": "learn_37",
+        "peekOfCode": "dic = {}\nfor word in splt:\n    if word not in dic:\n        cnt = splt.count(word)\n        dic[word] = cnt",
+        "detail": "learn_37",
+        "documentation": {}
+    },
+    {
+        "label": "file",
+        "kind": 5,
+        "importPath": "learn_38",
+        "description": "learn_38",
+        "peekOfCode": "file = open(\"quotes.txt\", \"r\")\nconsent = file.read().strip().lower().split()\nfile.close()\nfind = input(\"Find this word: \").lower()\ncnt = consent.count(find)\nprint(f\"The word {find} appears {cnt} times\")",
+        "detail": "learn_38",
+        "documentation": {}
+    },
+    {
+        "label": "consent",
+        "kind": 5,
+        "importPath": "learn_38",
+        "description": "learn_38",
+        "peekOfCode": "consent = file.read().strip().lower().split()\nfile.close()\nfind = input(\"Find this word: \").lower()\ncnt = consent.count(find)\nprint(f\"The word {find} appears {cnt} times\")",
+        "detail": "learn_38",
+        "documentation": {}
+    },
+    {
+        "label": "find",
+        "kind": 5,
+        "importPath": "learn_38",
+        "description": "learn_38",
+        "peekOfCode": "find = input(\"Find this word: \").lower()\ncnt = consent.count(find)\nprint(f\"The word {find} appears {cnt} times\")",
+        "detail": "learn_38",
+        "documentation": {}
+    },
+    {
+        "label": "cnt",
+        "kind": 5,
+        "importPath": "learn_38",
+        "description": "learn_38",
+        "peekOfCode": "cnt = consent.count(find)\nprint(f\"The word {find} appears {cnt} times\")",
+        "detail": "learn_38",
+        "documentation": {}
+    },
+    {
+        "label": "filenam",
+        "kind": 5,
+        "importPath": "learn_39",
+        "description": "learn_39",
+        "peekOfCode": "filenam = input(\"Enter file name:\")\nfile = open(filenam,\"r\")\nconsent = file.read().strip().replace(\" \", \"\")\nfile.close()\nprint(consent)",
+        "detail": "learn_39",
+        "documentation": {}
+    },
+    {
+        "label": "file",
+        "kind": 5,
+        "importPath": "learn_39",
+        "description": "learn_39",
+        "peekOfCode": "file = open(filenam,\"r\")\nconsent = file.read().strip().replace(\" \", \"\")\nfile.close()\nprint(consent)",
+        "detail": "learn_39",
+        "documentation": {}
+    },
+    {
+        "label": "consent",
+        "kind": 5,
+        "importPath": "learn_39",
+        "description": "learn_39",
+        "peekOfCode": "consent = file.read().strip().replace(\" \", \"\")\nfile.close()\nprint(consent)",
+        "detail": "learn_39",
+        "documentation": {}
+    },
+    {
+        "label": "x",
+        "kind": 5,
+        "importPath": "learn_4",
+        "description": "learn_4",
+        "peekOfCode": "x = int(input(\":~ Enter a positive integer ~:\"))\nx_sum = sum(i**3 for i in range(1, x + 1)) \nx_sqrt = math.sqrt(x_sum)\nprint(f\"Sum of cubes: {x_sum}\")\nprint(f\"Formatted sum: {x_sum:,}\")\nprint(f\"Square root (rounded): {x_sqrt:,.2f}\")",
+        "detail": "learn_4",
+        "documentation": {}
+    },
+    {
+        "label": "x_sum",
+        "kind": 5,
+        "importPath": "learn_4",
+        "description": "learn_4",
+        "peekOfCode": "x_sum = sum(i**3 for i in range(1, x + 1)) \nx_sqrt = math.sqrt(x_sum)\nprint(f\"Sum of cubes: {x_sum}\")\nprint(f\"Formatted sum: {x_sum:,}\")\nprint(f\"Square root (rounded): {x_sqrt:,.2f}\")",
+        "detail": "learn_4",
+        "documentation": {}
+    },
+    {
+        "label": "x_sqrt",
+        "kind": 5,
+        "importPath": "learn_4",
+        "description": "learn_4",
+        "peekOfCode": "x_sqrt = math.sqrt(x_sum)\nprint(f\"Sum of cubes: {x_sum}\")\nprint(f\"Formatted sum: {x_sum:,}\")\nprint(f\"Square root (rounded): {x_sqrt:,.2f}\")",
+        "detail": "learn_4",
+        "documentation": {}
+    },
+    {
+        "label": "is_float",
+        "kind": 2,
+        "importPath": "learn_40",
+        "description": "learn_40",
+        "peekOfCode": "def is_float(str):\n    try:\n        flt = float(str)\n        return True\n    except:\n        return False\nprint(is_float('3.45'))\nprint(is_float('3e4'))\nprint(is_float('abc'))\nprint(is_float('4'))",
+        "detail": "learn_40",
+        "documentation": {}
+    },
+    {
+        "label": "new_list_function",
+        "kind": 2,
+        "importPath": "learn_41",
+        "description": "learn_41",
+        "peekOfCode": "def new_list_function(lst):\n    i = 0\n    while i<3:\n        for item in lst:\n            print(item)\n        i += 1\ndef main():\n    while True:\n        val = input(\"Enter value to be added to list:\").lower()\n        if val.lower() == \"exit\":",
+        "detail": "learn_41",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "learn_41",
+        "description": "learn_41",
+        "peekOfCode": "def main():\n    while True:\n        val = input(\"Enter value to be added to list:\").lower()\n        if val.lower() == \"exit\":\n            new_list_function(inp_lst)\n            break\n        else:\n            inp_lst.append(val)\nif __name__ == \"__main__\":\n    main()",
+        "detail": "learn_41",
+        "documentation": {}
+    },
+    {
+        "label": "inp_lst",
+        "kind": 5,
+        "importPath": "learn_41",
+        "description": "learn_41",
+        "peekOfCode": "inp_lst = []\ndef new_list_function(lst):\n    i = 0\n    while i<3:\n        for item in lst:\n            print(item)\n        i += 1\ndef main():\n    while True:\n        val = input(\"Enter value to be added to list:\").lower()",
+        "detail": "learn_41",
+        "documentation": {}
+    },
+    {
+        "label": "return_list",
+        "kind": 2,
+        "importPath": "learn_42",
+        "description": "learn_42",
+        "peekOfCode": "def return_list(str):\n    if \",\" in str:\n        return str.split(\",\")\n    if \" \" in str:\n        return str.split(\" \")\n    else:\n        return str.split()\n# FREEZE CODE BEGIN\ndef main():\n    #DO NOT MODIFY THIS FUNCTION",
+        "detail": "learn_42",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "learn_42",
+        "description": "learn_42",
+        "peekOfCode": "def main():\n    #DO NOT MODIFY THIS FUNCTION\n    the_string = input(\"Enter the string: \\n\")\n    result = return_list(the_string)\n    print(result)\nmain()\n# FREEZE CODE END",
+        "detail": "learn_42",
+        "documentation": {}
+    },
+    {
+        "label": "mutate_lst",
+        "kind": 2,
+        "importPath": "learn_43",
+        "description": "learn_43",
+        "peekOfCode": "def mutate_lst(lst, indx, val):\n    lst[indx] = val\n    return lst\ndef remove_indx(lst, indx):\n    return lst.pop(indx)\ndef reverse_lst(lst , indx):\n    return lst[::-1]\n# FREEZE CODE BEGIN\ndef main():\n    #DO NOT MODIFY THIS FUNCTION",
+        "detail": "learn_43",
+        "documentation": {}
+    },
+    {
+        "label": "remove_indx",
+        "kind": 2,
+        "importPath": "learn_43",
+        "description": "learn_43",
+        "peekOfCode": "def remove_indx(lst, indx):\n    return lst.pop(indx)\ndef reverse_lst(lst , indx):\n    return lst[::-1]\n# FREEZE CODE BEGIN\ndef main():\n    #DO NOT MODIFY THIS FUNCTION\n    user_list = input(\"Enter values in list separated by commas: \\n\")\n    user_list = user_list.split(\",\")\n    user_list = [int(i) for i in user_list]",
+        "detail": "learn_43",
+        "documentation": {}
+    },
+    {
+        "label": "reverse_lst",
+        "kind": 2,
+        "importPath": "learn_43",
+        "description": "learn_43",
+        "peekOfCode": "def reverse_lst(lst , indx):\n    return lst[::-1]\n# FREEZE CODE BEGIN\ndef main():\n    #DO NOT MODIFY THIS FUNCTION\n    user_list = input(\"Enter values in list separated by commas: \\n\")\n    user_list = user_list.split(\",\")\n    user_list = [int(i) for i in user_list]\n    print(user_list)\n    print(\"Menu: \")",
+        "detail": "learn_43",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "learn_43",
+        "description": "learn_43",
+        "peekOfCode": "def main():\n    #DO NOT MODIFY THIS FUNCTION\n    user_list = input(\"Enter values in list separated by commas: \\n\")\n    user_list = user_list.split(\",\")\n    user_list = [int(i) for i in user_list]\n    print(user_list)\n    print(\"Menu: \")\n    print(\"mutate list(m), remove (r), reverse_list (R)\")\n    user_choice = input(\"Enter choice (m,r,R): \\n\")\n    if user_choice == 'm':",
+        "detail": "learn_43",
+        "documentation": {}
+    },
+    {
+        "label": "add_update",
+        "kind": 2,
+        "importPath": "learn_44",
+        "description": "learn_44",
+        "peekOfCode": "def add_update(d, n, g):\n    d[n] = g\ndef look_up(d, n):\n    if n in d:\n        grade = d.get(n)\n        print(f\"{n} has a grade of {grade}\")\n    else:\n        print(\"This person dont exist homie\")\ndef main():\n    dic = {}",
+        "detail": "learn_44",
+        "documentation": {}
+    },
+    {
+        "label": "look_up",
+        "kind": 2,
+        "importPath": "learn_44",
+        "description": "learn_44",
+        "peekOfCode": "def look_up(d, n):\n    if n in d:\n        grade = d.get(n)\n        print(f\"{n} has a grade of {grade}\")\n    else:\n        print(\"This person dont exist homie\")\ndef main():\n    dic = {}\n    print(\"a - Add or update a student\\nl - Look up a student’s grade\\nq - Quit\")\n    act = input(\"Choose: \").lower()",
+        "detail": "learn_44",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "learn_44",
+        "description": "learn_44",
+        "peekOfCode": "def main():\n    dic = {}\n    print(\"a - Add or update a student\\nl - Look up a student’s grade\\nq - Quit\")\n    act = input(\"Choose: \").lower()\n    if act == \"a\":\n        name = input(\"Enter name:\").capitalize()\n        grd = int(input(\"Enter grade:\"))\n        add_update(dic, name, grd)\n    if act == \"l\":\n        name = input(\"Enter name:\").capitalize()",
+        "detail": "learn_44",
+        "documentation": {}
+    },
+    {
+        "label": "openfile",
+        "kind": 2,
+        "importPath": "learn_45",
+        "description": "learn_45",
+        "peekOfCode": "def openfile(filename):\n    file = open(filename, \"r\")\n    content = file.readlines()\n    file.close()\n    splt = {}\n    for line in content:\n        splt[line.strip().split(\", \")[0]] = (line.strip().split(\", \")[1])\n    return splt\ndef main():\n    file = openfile(\"capitals.txt\")",
+        "detail": "learn_45",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "learn_45",
+        "description": "learn_45",
+        "peekOfCode": "def main():\n    file = openfile(\"capitals.txt\")\n    inp = input(\"Enter a country: \").capitalize()\n    if inp not in file:\n        print(\"Capital not found\")\n    else:\n        print(f\"Capital: {file[inp]}\")\nif __name__ == \"__main__\":\n    main()",
+        "detail": "learn_45",
+        "documentation": {}
+    },
+    {
+        "label": "openfile",
+        "kind": 2,
+        "importPath": "learn_46",
+        "description": "learn_46",
+        "peekOfCode": "def openfile(filename):\n    openfile = open(filename, \"r\")\n    file = openfile.read().lower()\n    openfile.close()\n    stp = \"\"\n    for ch in file:\n        if ch.isalpha():\n            stp += ch\n    return stp\ndef find_frequent():",
+        "detail": "learn_46",
+        "documentation": {}
+    },
+    {
+        "label": "find_frequent",
+        "kind": 2,
+        "importPath": "learn_46",
+        "description": "learn_46",
+        "peekOfCode": "def find_frequent():\n    dic = {}\n    file = openfile(\"sample.txt\")\n    for ch in file:\n        if ch in dic:\n            dic[ch] += 1\n        else:\n            dic[ch] = 1\n    return dic\nfrequence = find_frequent()",
+        "detail": "learn_46",
+        "documentation": {}
+    },
+    {
+        "label": "frequence",
+        "kind": 5,
+        "importPath": "learn_46",
+        "description": "learn_46",
+        "peekOfCode": "frequence = find_frequent()\nmaxlet = max(frequence, key=lambda x: frequence[x])\nprint(maxlet)",
+        "detail": "learn_46",
+        "documentation": {}
+    },
+    {
+        "label": "maxlet",
+        "kind": 5,
+        "importPath": "learn_46",
+        "description": "learn_46",
+        "peekOfCode": "maxlet = max(frequence, key=lambda x: frequence[x])\nprint(maxlet)",
+        "detail": "learn_46",
+        "documentation": {}
+    },
+    {
+        "label": "openfile",
+        "kind": 2,
+        "importPath": "learn_47",
+        "description": "learn_47",
+        "peekOfCode": "def openfile(filename):\n    keyword = input(\"Input a word:\").lower()\n    file = open(filename,\"r\")\n    lines = file.readlines()\n    found = False\n    for i in range(len(lines)):\n        line_words = lines[i].strip().lower().strip(\".,!?\\\"'\").split()\n        if keyword in line_words:\n            print(lines[i].strip())\n            found = True",
+        "detail": "learn_47",
+        "documentation": {}
+    },
+    {
+        "label": "dic",
+        "kind": 5,
+        "importPath": "learn_48",
+        "description": "learn_48",
+        "peekOfCode": "dic = {}\nfilename = \"score.txt\"\nfile = open(filename, \"r\")\ncontent = file.readlines()\nfor line in content:\n    clean = line.strip().split(\", \")\n    num = int(clean[1])\n    name = clean[0]\n    dic[name] = num\nscored = sorted(dic.items(), key=lambda x: x[1], reverse=True)",
+        "detail": "learn_48",
+        "documentation": {}
+    },
+    {
+        "label": "filename",
+        "kind": 5,
+        "importPath": "learn_48",
+        "description": "learn_48",
+        "peekOfCode": "filename = \"score.txt\"\nfile = open(filename, \"r\")\ncontent = file.readlines()\nfor line in content:\n    clean = line.strip().split(\", \")\n    num = int(clean[1])\n    name = clean[0]\n    dic[name] = num\nscored = sorted(dic.items(), key=lambda x: x[1], reverse=True)\nfor i, (name, score) in enumerate(scored, start = 1):",
+        "detail": "learn_48",
+        "documentation": {}
+    },
+    {
+        "label": "file",
+        "kind": 5,
+        "importPath": "learn_48",
+        "description": "learn_48",
+        "peekOfCode": "file = open(filename, \"r\")\ncontent = file.readlines()\nfor line in content:\n    clean = line.strip().split(\", \")\n    num = int(clean[1])\n    name = clean[0]\n    dic[name] = num\nscored = sorted(dic.items(), key=lambda x: x[1], reverse=True)\nfor i, (name, score) in enumerate(scored, start = 1):\n    print(f\"{i}. {name} - {score}\")",
+        "detail": "learn_48",
+        "documentation": {}
+    },
+    {
+        "label": "content",
+        "kind": 5,
+        "importPath": "learn_48",
+        "description": "learn_48",
+        "peekOfCode": "content = file.readlines()\nfor line in content:\n    clean = line.strip().split(\", \")\n    num = int(clean[1])\n    name = clean[0]\n    dic[name] = num\nscored = sorted(dic.items(), key=lambda x: x[1], reverse=True)\nfor i, (name, score) in enumerate(scored, start = 1):\n    print(f\"{i}. {name} - {score}\")",
+        "detail": "learn_48",
+        "documentation": {}
+    },
+    {
+        "label": "scored",
+        "kind": 5,
+        "importPath": "learn_48",
+        "description": "learn_48",
+        "peekOfCode": "scored = sorted(dic.items(), key=lambda x: x[1], reverse=True)\nfor i, (name, score) in enumerate(scored, start = 1):\n    print(f\"{i}. {name} - {score}\")",
+        "detail": "learn_48",
+        "documentation": {}
+    },
+    {
+        "label": "book",
+        "kind": 6,
+        "importPath": "learn_49",
+        "description": "learn_49",
+        "peekOfCode": "class book:\n    def __init__(self, title, author, year):\n        self.title = title\n        self.author = author\n        self.year = year\n    def __str__(self):\n        return f\"{self.title} by {self.author} ({self.year})\"\n    def __eq__(self, other):\n        return self.year == other.year\n    def __lt__(self, other):",
+        "detail": "learn_49",
+        "documentation": {}
+    },
+    {
+        "label": "books",
+        "kind": 5,
+        "importPath": "learn_49",
+        "description": "learn_49",
+        "peekOfCode": "books = [\n    book(\"Dune\", \"Frank Herbert\", 1965),\n    book(\"Snow Crash\", \"Neal Stephenson\", 1992),\n    book(\"1984\", \"George Orwell\", 1949)\n]\nsorted_books = sorted(books)  # uses __lt__ internally\nfor b in sorted_books:\n    print(b)",
+        "detail": "learn_49",
+        "documentation": {}
+    },
+    {
+        "label": "sorted_books",
+        "kind": 5,
+        "importPath": "learn_49",
+        "description": "learn_49",
+        "peekOfCode": "sorted_books = sorted(books)  # uses __lt__ internally\nfor b in sorted_books:\n    print(b)",
+        "detail": "learn_49",
+        "documentation": {}
+    },
+    {
+        "label": "user",
+        "kind": 5,
+        "importPath": "learn_5",
+        "description": "learn_5",
+        "peekOfCode": "user = input(\":~ Enter a sentence ~:\")\nact = int(input(\":~ Choose an option (1) Capitalize (2) Title Case (3) Swap Case ~:\"))\nif act == 1:\n    formatuser =user.capitalize()\nelif act == 2:\n    formatuser =user.title()\nelif act == 3:\n    formatuser =user.swapcase()\nprint(f\"Formatted Text: {formatuser}\")\ninx = 0",
+        "detail": "learn_5",
+        "documentation": {}
+    },
+    {
+        "label": "act",
+        "kind": 5,
+        "importPath": "learn_5",
+        "description": "learn_5",
+        "peekOfCode": "act = int(input(\":~ Choose an option (1) Capitalize (2) Title Case (3) Swap Case ~:\"))\nif act == 1:\n    formatuser =user.capitalize()\nelif act == 2:\n    formatuser =user.title()\nelif act == 3:\n    formatuser =user.swapcase()\nprint(f\"Formatted Text: {formatuser}\")\ninx = 0\nfor ch in user.lower():",
+        "detail": "learn_5",
+        "documentation": {}
+    },
+    {
+        "label": "inx",
+        "kind": 5,
+        "importPath": "learn_5",
+        "description": "learn_5",
+        "peekOfCode": "inx = 0\nfor ch in user.lower():\n    if ch == \"e\":\n        inx += 1\nprint(f\"e' Count: {inx}\")\nif user.startswith(\" \"):\n    usertrimmed = user[1:]\nelif user.endswith(\" \"):\n    usertrimmed = user[:-1]\nelif user.startswith(\" \") and user.endswith(\" \"):",
+        "detail": "learn_5",
+        "documentation": {}
+    },
+    {
+        "label": "userreplace",
+        "kind": 5,
+        "importPath": "learn_5",
+        "description": "learn_5",
+        "peekOfCode": "userreplace = usertrimmed.replace(\" \", \"_\")\nprint(f\"Replaced Spaces: {userreplace}\")\nusertrimmed = usertrimmed.lower()\nstartswith = False\nendswith = False\nif usertrimmed.startswith(\"the\"):\n    startswith = True\nif usertrimmed.endswith(\"end\"):\n    endswith = True\nprint(f\"Starts with 'The': {startswith}\")",
+        "detail": "learn_5",
+        "documentation": {}
+    },
+    {
+        "label": "usertrimmed",
+        "kind": 5,
+        "importPath": "learn_5",
+        "description": "learn_5",
+        "peekOfCode": "usertrimmed = usertrimmed.lower()\nstartswith = False\nendswith = False\nif usertrimmed.startswith(\"the\"):\n    startswith = True\nif usertrimmed.endswith(\"end\"):\n    endswith = True\nprint(f\"Starts with 'The': {startswith}\")\nprint(f\"Ends with 'end': {endswith}\")",
+        "detail": "learn_5",
+        "documentation": {}
+    },
+    {
+        "label": "startswith",
+        "kind": 5,
+        "importPath": "learn_5",
+        "description": "learn_5",
+        "peekOfCode": "startswith = False\nendswith = False\nif usertrimmed.startswith(\"the\"):\n    startswith = True\nif usertrimmed.endswith(\"end\"):\n    endswith = True\nprint(f\"Starts with 'The': {startswith}\")\nprint(f\"Ends with 'end': {endswith}\")",
+        "detail": "learn_5",
+        "documentation": {}
+    },
+    {
+        "label": "endswith",
+        "kind": 5,
+        "importPath": "learn_5",
+        "description": "learn_5",
+        "peekOfCode": "endswith = False\nif usertrimmed.startswith(\"the\"):\n    startswith = True\nif usertrimmed.endswith(\"end\"):\n    endswith = True\nprint(f\"Starts with 'The': {startswith}\")\nprint(f\"Ends with 'end': {endswith}\")",
+        "detail": "learn_5",
+        "documentation": {}
+    },
+    {
+        "label": "Car",
+        "kind": 6,
+        "importPath": "learn_50",
+        "description": "learn_50",
+        "peekOfCode": "class Car:\n    def __init__(self, make, model, year, mileage):\n        self.make = make\n        self.model = model\n        self.year = year\n        self.mileage = mileage\n    def __str__(self):\n        return f\"{self.year} {self.make} {self.model} with {self.mileage} miles\"\n    def drive(self, miles):\n        self.mileage += miles",
+        "detail": "learn_50",
+        "documentation": {}
+    },
+    {
+        "label": "Player",
+        "kind": 6,
+        "importPath": "learn_51",
+        "description": "learn_51",
+        "peekOfCode": "class Player:\n    def __init__(self, user, score, level):\n        self.user = user\n        self.score = score\n        self.level = level\n    def __lt__(self, other):\n        return self.score < other.score\n    def __gt__(self, other):\n        return self.score > other.score\n    def __eq__(self, other):",
+        "detail": "learn_51",
+        "documentation": {}
+    },
+    {
+        "label": "BankAccount",
+        "kind": 6,
+        "importPath": "learn_52",
+        "description": "learn_52",
+        "peekOfCode": "class BankAccount:\n    def __init__(self, name, balance=0, acc_type = \"Checking\"):\n        if acc_type in [\"Checking\", \"Savings\"]:\n            self.name = name\n            self.balance = balance\n            self.__acc_type = acc_type\n            history = []\n            self._history = history\n            self.__acc_num = BankAccount.generate_account_number(name)\n        else:",
+        "detail": "learn_52",
+        "documentation": {}
+    },
+    {
+        "label": "Player",
+        "kind": 6,
+        "importPath": "learn_52",
+        "description": "learn_52",
+        "peekOfCode": "class Player:\n    def __init__(self, user, bankacc, score=0, level=0):\n        self.user = user\n        self.score = score\n        self.level = level\n        self.bankacc = bankacc\n    def earn_points(self, amt):\n        self.score += amt\n    def level_up(self):\n        self.level += 1",
+        "detail": "learn_52",
+        "documentation": {}
+    },
+    {
+        "label": "GameManager",
+        "kind": 6,
+        "importPath": "learn_52",
+        "description": "learn_52",
+        "peekOfCode": "class GameManager:\n    def __init__(self):\n        self.all_players = []\n    def add_player(self, user,acc_num):\n        self.all_players.append(user, acc_num)\n    def get_player(self, user):\n        return self.all_players[user]\n    def transfer_between_players(self, from_u, to_u, amt):\n        self.all_players[from_u].transfer_to(to_u, amt)\n    def simulate_battle(self, user, opp):",
+        "detail": "learn_52",
+        "documentation": {}
+    },
+    {
+        "label": "run_sample_game",
+        "kind": 2,
+        "importPath": "learn_52",
+        "description": "learn_52",
+        "peekOfCode": "def run_sample_game():\n    gm = GameManager()\n    # Add sample players\n    gm.add_player(\"Tyler\",  BankAccount(\"Tyler\"))\n    gm.add_player(\"Jordan\", BankAccount(\"Jordan\"))\n    gm.add_player(\"Sam\",  BankAccount(\"Sam\"))\n    # Earn points and level up\n    gm.get_player(\"Tyler\").earn_points(120)\n    gm.get_player(\"Tyler\").level_up()\n    gm.get_player(\"Jordan\").earn_points(100)",
+        "detail": "learn_52",
+        "documentation": {}
+    },
+    {
+        "label": "BankAccount",
+        "kind": 6,
+        "importPath": "learn_53",
+        "description": "learn_53",
+        "peekOfCode": "class BankAccount:\n    def __init__(self, name, balance=0, acc_type = \"Checking\"):\n        if acc_type in [\"Checking\", \"Savings\"]:\n            self.name = name\n            self.balance = balance\n            self.__acc_type = acc_type\n            history = []\n            self._history = history\n            self.__acc_num = BankAccount.generate_account_number(name)\n        else:",
+        "detail": "learn_53",
+        "documentation": {}
+    },
+    {
+        "label": "Item",
+        "kind": 6,
+        "importPath": "learn_53",
+        "description": "learn_53",
+        "peekOfCode": "class Item:\n    def __init__(self, name, price, category, stock):\n        self.name = name\n        self.price = price\n        self.category = category\n        self.stock = stock\n    def in_stock(self):\n        if self.stock > 0:\n            return True\n        else:",
+        "detail": "learn_53",
+        "documentation": {}
+    },
+    {
+        "label": "Customer",
+        "kind": 6,
+        "importPath": "learn_53",
+        "description": "learn_53",
+        "peekOfCode": "class Customer:\n    def __init__(self, name, bank, cart = [], total = 0):\n        self.name = name\n        self.bank = bank\n        self.cart = cart\n        self.total = total\n    def buy(self, item):\n        if self.bank.balance >= item.price:\n            self.bank.balance -= item.price\n            self.cart.append(item.name)",
+        "detail": "learn_53",
+        "documentation": {}
+    },
+    {
+        "label": "ShopManager",
+        "kind": 6,
+        "importPath": "learn_53",
+        "description": "learn_53",
+        "peekOfCode": "class ShopManager:\n    def __init__(self):\n        self.item = []\n        self.customer = []\n    def add_item(self,item):\n        self.item.append(item)\n    def add_customer(self, customer):\n        self.customer.append(customer)\n    def process_purchase(self, cust_name, item_name):\n        if self.item[item_name].in_stock():",
+        "detail": "learn_53",
+        "documentation": {}
+    },
+    {
+        "label": "shop",
+        "kind": 5,
+        "importPath": "learn_53",
+        "description": "learn_53",
+        "peekOfCode": "shop = ShopManager()\n# Create and add some items to inventory\nitem1 = Item(\"Laptop\", 1000, \"Electronics\", 5)\nitem2 = Item(\"Notebook\", 5, \"Stationery\", 50)\nitem3 = Item(\"Water Bottle\", 15, \"Accessories\", 0)  # out of stock\nshop.add_item(item1)\nshop.add_item(item2)\nshop.add_item(item3)\n# Show inventory\nshop.show_inventory()",
+        "detail": "learn_53",
+        "documentation": {}
+    },
+    {
+        "label": "item1",
+        "kind": 5,
+        "importPath": "learn_53",
+        "description": "learn_53",
+        "peekOfCode": "item1 = Item(\"Laptop\", 1000, \"Electronics\", 5)\nitem2 = Item(\"Notebook\", 5, \"Stationery\", 50)\nitem3 = Item(\"Water Bottle\", 15, \"Accessories\", 0)  # out of stock\nshop.add_item(item1)\nshop.add_item(item2)\nshop.add_item(item3)\n# Show inventory\nshop.show_inventory()\n# Should print:\n# Laptop - $1000 (5 in stock)",
+        "detail": "learn_53",
+        "documentation": {}
+    },
+    {
+        "label": "item2",
+        "kind": 5,
+        "importPath": "learn_53",
+        "description": "learn_53",
+        "peekOfCode": "item2 = Item(\"Notebook\", 5, \"Stationery\", 50)\nitem3 = Item(\"Water Bottle\", 15, \"Accessories\", 0)  # out of stock\nshop.add_item(item1)\nshop.add_item(item2)\nshop.add_item(item3)\n# Show inventory\nshop.show_inventory()\n# Should print:\n# Laptop - $1000 (5 in stock)\n# Notebook - $5 (50 in stock)",
+        "detail": "learn_53",
+        "documentation": {}
+    },
+    {
+        "label": "item3",
+        "kind": 5,
+        "importPath": "learn_53",
+        "description": "learn_53",
+        "peekOfCode": "item3 = Item(\"Water Bottle\", 15, \"Accessories\", 0)  # out of stock\nshop.add_item(item1)\nshop.add_item(item2)\nshop.add_item(item3)\n# Show inventory\nshop.show_inventory()\n# Should print:\n# Laptop - $1000 (5 in stock)\n# Notebook - $5 (50 in stock)\n# Water Bottle - $15 (OUT OF STOCK)",
+        "detail": "learn_53",
+        "documentation": {}
+    },
+    {
+        "label": "cust1",
+        "kind": 5,
+        "importPath": "learn_53",
+        "description": "learn_53",
+        "peekOfCode": "cust1 = Customer(\"Alice\", BankAccount(\"Alice\", 1200))\ncust2 = Customer(\"Bob\", BankAccount(\"Bob\", 50))\nshop.add_customer(cust1)\nshop.add_customer(cust2)\n# Customer tries to buy an in-stock item\nshop.process_purchase(\"Alice\", \"Laptop\")\n# Should reduce Alice's balance to 200, reduce stock of Laptop to 4\n# Should log the transaction in her account and purchase history\n# Customer tries to buy item out of stock\nshop.process_purchase(\"Bob\", \"Water Bottle\")",
+        "detail": "learn_53",
+        "documentation": {}
+    },
+    {
+        "label": "cust2",
+        "kind": 5,
+        "importPath": "learn_53",
+        "description": "learn_53",
+        "peekOfCode": "cust2 = Customer(\"Bob\", BankAccount(\"Bob\", 50))\nshop.add_customer(cust1)\nshop.add_customer(cust2)\n# Customer tries to buy an in-stock item\nshop.process_purchase(\"Alice\", \"Laptop\")\n# Should reduce Alice's balance to 200, reduce stock of Laptop to 4\n# Should log the transaction in her account and purchase history\n# Customer tries to buy item out of stock\nshop.process_purchase(\"Bob\", \"Water Bottle\")\n# Should print: \"Item is out of stock.\" (or similar)",
+        "detail": "learn_53",
+        "documentation": {}
+    },
+    {
+        "label": "user",
+        "kind": 5,
+        "importPath": "learn_6",
+        "description": "learn_6",
+        "peekOfCode": "user = input(\":~ Enter a sentence ~:\") \nuserreversed = \"\"\nc = len(user)\nprint (c)\nfor i, ch in enumerate(user):\n    if ch == \" \":\n        userreversed += user[i+1 : c]\n        c = i\n        print(i)\n        print(c)",
+        "detail": "learn_6",
+        "documentation": {}
+    },
+    {
+        "label": "userreversed",
+        "kind": 5,
+        "importPath": "learn_6",
+        "description": "learn_6",
+        "peekOfCode": "userreversed = \"\"\nc = len(user)\nprint (c)\nfor i, ch in enumerate(user):\n    if ch == \" \":\n        userreversed += user[i+1 : c]\n        c = i\n        print(i)\n        print(c)\nprint(f\"Reversed sentence: {userreversed}\")",
+        "detail": "learn_6",
+        "documentation": {}
+    },
+    {
+        "label": "c",
+        "kind": 5,
+        "importPath": "learn_6",
+        "description": "learn_6",
+        "peekOfCode": "c = len(user)\nprint (c)\nfor i, ch in enumerate(user):\n    if ch == \" \":\n        userreversed += user[i+1 : c]\n        c = i\n        print(i)\n        print(c)\nprint(f\"Reversed sentence: {userreversed}\")",
+        "detail": "learn_6",
+        "documentation": {}
+    },
+    {
+        "label": "is_palindrome",
+        "kind": 2,
+        "importPath": "learn_7",
+        "description": "learn_7",
+        "peekOfCode": "def is_palindrome(s):\n    s = s.lower()\n    alphad = \"\"\n    for ch in s:\n        if ch.isalpha():\n            alphad+= ch\n    reverse = \"\"\n    for c in alphad[::-1]:\n        reverse += c\n    print(alphad)",
+        "detail": "learn_7",
+        "documentation": {}
+    },
+    {
+        "label": "s_one",
+        "kind": 5,
+        "importPath": "learn_7",
+        "description": "learn_7",
+        "peekOfCode": "s_one = \"A man, a plan, a canal, Panama!\"\ns_two = \"The cat, quickly, ran under the table.\"\nprint(is_palindrome(s_two))",
+        "detail": "learn_7",
+        "documentation": {}
+    },
+    {
+        "label": "s_two",
+        "kind": 5,
+        "importPath": "learn_7",
+        "description": "learn_7",
+        "peekOfCode": "s_two = \"The cat, quickly, ran under the table.\"\nprint(is_palindrome(s_two))",
+        "detail": "learn_7",
+        "documentation": {}
+    },
+    {
+        "label": "s",
+        "kind": 5,
+        "importPath": "learn_8",
+        "description": "learn_8",
+        "peekOfCode": "s = input(\"Input \")\ninx = s.find(\",\")\nfintial = s[inx + 2:inx + 3]\nlname = s[:inx]\nfintial = fintial.capitalize()\nlname = lname.capitalize()\nprint(f\"{fintial}. {lname}\")",
+        "detail": "learn_8",
+        "documentation": {}
+    },
+    {
+        "label": "inx",
+        "kind": 5,
+        "importPath": "learn_8",
+        "description": "learn_8",
+        "peekOfCode": "inx = s.find(\",\")\nfintial = s[inx + 2:inx + 3]\nlname = s[:inx]\nfintial = fintial.capitalize()\nlname = lname.capitalize()\nprint(f\"{fintial}. {lname}\")",
+        "detail": "learn_8",
+        "documentation": {}
+    },
+    {
+        "label": "fintial",
+        "kind": 5,
+        "importPath": "learn_8",
+        "description": "learn_8",
+        "peekOfCode": "fintial = s[inx + 2:inx + 3]\nlname = s[:inx]\nfintial = fintial.capitalize()\nlname = lname.capitalize()\nprint(f\"{fintial}. {lname}\")",
+        "detail": "learn_8",
+        "documentation": {}
+    },
+    {
+        "label": "lname",
+        "kind": 5,
+        "importPath": "learn_8",
+        "description": "learn_8",
+        "peekOfCode": "lname = s[:inx]\nfintial = fintial.capitalize()\nlname = lname.capitalize()\nprint(f\"{fintial}. {lname}\")",
+        "detail": "learn_8",
+        "documentation": {}
+    },
+    {
+        "label": "fintial",
+        "kind": 5,
+        "importPath": "learn_8",
+        "description": "learn_8",
+        "peekOfCode": "fintial = fintial.capitalize()\nlname = lname.capitalize()\nprint(f\"{fintial}. {lname}\")",
+        "detail": "learn_8",
+        "documentation": {}
+    },
+    {
+        "label": "lname",
+        "kind": 5,
+        "importPath": "learn_8",
+        "description": "learn_8",
+        "peekOfCode": "lname = lname.capitalize()\nprint(f\"{fintial}. {lname}\")",
+        "detail": "learn_8",
+        "documentation": {}
+    },
+    {
+        "label": "act",
+        "kind": 5,
+        "importPath": "learn_9",
+        "description": "learn_9",
+        "peekOfCode": "act = input(\":~ Enter filename ~: \")\ntry:\n    with open(act, \"r\") as file:\n        content = file.read()\nexcept:\n        print(\"File not found. Creating a new file.\")\n        content = \"\"\nfileAdd = input(\":~ Enter a new line to add ~:\")\nwith open(act, \"a\") as file:\n     file.write(fileAdd, \"\\n\")",
+        "detail": "learn_9",
+        "documentation": {}
+    },
+    {
+        "label": "fileAdd",
+        "kind": 5,
+        "importPath": "learn_9",
+        "description": "learn_9",
+        "peekOfCode": "fileAdd = input(\":~ Enter a new line to add ~:\")\nwith open(act, \"a\") as file:\n     file.write(fileAdd, \"\\n\")\nwith open(act, \"r\") as file:\n     content = file.read()\nprint(\"Updated File Content: \\n\", content)",
+        "detail": "learn_9",
+        "documentation": {}
+    }
+]

@@ -1,0 +1,4 @@
+Hello there!
+This is a simple text file.
+It has a few lines.
+Let's count them.
